@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tawakal Brand Studio</title>
+<meta name="claude:search" content="Dashboard brand berbahasa Indonesia untuk mencatat cashflow dalam Rupiah, profil brand, rencana kerja, ide inovasi, kompetitor, kalender konten, dan jurnal entrepreneur.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5ef;--card:#fff;--ink:#15251f;--mut:#5d6d66;--line:#dbe1d8;--pri:#14513f;--on:#fff;--acc:#e3a21a;--in:#177245;--out:#b83b2e;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1714;--card:#182320;--ink:#e8efe9;--mut:#9aaba3;--line:#2b3a34;--pri:#7fd1b0;--on:#0c1a15;--in:#6fd69a;--out:#ff8d7e}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1714;--card:#182320;--ink:#e8efe9;--mut:#9aaba3;--line:#2b3a34;--pri:#7fd1b0;--on:#0c1a15;--in:#6fd69a;--out:#ff8d7e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:16px}
+h1,h2,.big{font-family:'Bricolage Grotesque',system-ui,sans-serif;margin:0}h1{font-size:1.7rem}h2{font-size:1.15rem;margin:18px 0 8px}
+nav{display:flex;gap:6px;overflow-x:auto;padding:12px 0}
+button,input,select,textarea{font:inherit;color:inherit;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:9px 12px}
+button{cursor:pointer;white-space:nowrap}.on,.pri{background:var(--pri);color:var(--on);border-color:var(--pri)}
+button:disabled{opacity:.5}:focus-visible{outline:3px solid var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+label{display:block;font-size:.85rem;color:var(--mut)}label>*{display:block;width:100%;margin-top:3px;color:var(--ink)}
+.big{font-size:1.5rem}.in{color:var(--in)}.out{color:var(--out)}.mut{color:var(--mut);font-size:.87rem}
+.row{display:flex;gap:8px;justify-content:space-between;align-items:start;flex-wrap:wrap}
+.bar{height:8px;background:var(--acc);border-radius:9px}
+p.v{margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+</style><style>
+:root{--bg:#f8f5f0;--card:#fffdfa;--ink:#2f3a34;--mut:#748078;--line:#e9e2d8;--pri:#4f7260;--on:#fff;--acc:#d9929a;--in:#3f8a66;--out:#c2525c}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141816;--card:#1d2320;--ink:#ecf0ec;--mut:#9ca9a1;--line:#2e3732;--pri:#a3cdb5;--on:#142019;--acc:#e5a5ac;--in:#83d0a8;--out:#ff969d}}
+:root[data-theme=dark]{--bg:#141816;--card:#1d2320;--ink:#ecf0ec;--mut:#9ca9a1;--line:#2e3732;--pri:#a3cdb5;--on:#142019;--acc:#e5a5ac;--in:#83d0a8;--out:#ff969d}
+body,h1,h2,.big{font-family:Inter,system-ui,sans-serif}.wrap{max-width:980px}
+h1{font-size:2rem;letter-spacing:-.03em}h2,.big{letter-spacing:-.02em;font-weight:700}
+.card{border-radius:22px;padding:18px;box-shadow:0 8px 28px #5a46320d}
+button,input,select,textarea{border-radius:14px}nav button{border-radius:99px;font-weight:500}
+.grid>.card:nth-child(1){background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 22%,var(--card)),var(--card))}
+.grid>.card:nth-child(2){background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,var(--card)),var(--card))}
+.gfx{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}svg{width:100%;height:auto;display:block;margin-top:8px}svg text{fill:var(--mut);font-size:12px}
+.donut{width:150px;height:150px;border-radius:50%;margin:12px auto;-webkit-mask:radial-gradient(transparent 48px,#000 49px);mask:radial-gradient(transparent 48px,#000 49px)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.xl{overflow:auto;max-height:420px;border:1px solid var(--line);border-radius:14px;margin-top:10px}table{border-collapse:collapse;width:100%;font-size:.85rem;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{border:1px solid var(--line);padding:7px 10px;text-align:left}th{position:sticky;top:0;background:color-mix(in srgb,var(--pri) 16%,var(--card))}.n{text-align:right}tfoot td{font-weight:700}td button{padding:3px 8px}
+.warn{border-color:var(--out);color:var(--out)}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--bg)}
+.hero{background:linear-gradient(120deg,color-mix(in srgb,var(--pri) 30%,var(--card)),color-mix(in srgb,var(--acc) 30%,var(--card)))}
+.quick{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-top:12px}.quick button{padding:14px;font-weight:600;white-space:normal}
+.rw{display:grid;gap:6px;grid-template-columns:2fr 1fr 1.3fr 1.3fr 1fr auto;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}.rw>*{min-width:0;width:100%}.rw b{text-align:right}
+@media(max-width:600px){.rw{grid-template-columns:1fr 1fr}}
+.it{display:grid;gap:6px;grid-template-columns:2fr 1.4fr .8fr 1.3fr auto;align-items:center;padding:8px 0;border-bottom:1px dashed var(--line)}.it>*{min-width:0;width:100%}.it b{text-align:right}
+@media(max-width:600px){.it{grid-template-columns:1fr 1fr}.it input:first-child{grid-column:1/-1}}
+</style></head><body>
+<div class="wrap">
+<div class="row"><h1 id="brand">Tawakal</h1><span class="mut" id="status">Memuat data…</span></div>
+<nav id="nav"></nav><main id="main"></main>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const rp=n=>(n<0?'−':'')+'Rp'+Math.abs(Math.round(n)).toLocaleString('id-ID');
+const today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const IN=['Penjualan','Penjualan reseller / konsinyasi','Jasa','DP / pelunasan pesanan','Modal pemilik','Investor','Pinjaman','Hibah / hadiah','Pendapatan lain'];
+const OUT=['HPP / bahan / stok','Iklan & marketing','Endorse / influencer','Gaji & freelance','Operasional','Sewa & utilitas','Alat / aset','Bayar pinjaman','Prive (pribadi)'];
+const MODAL=['Modal pemilik','Investor','Pinjaman'];
+const NONPL=['Modal pemilik','Investor','Pinjaman','Alat / aset','Bayar pinjaman','Prive (pribadi)'];
+// [key, label, type/options]
+const M={
+endorse:{t:'Endorse',h:'Catat tiap kerja sama. Produk gratis dihitung sebesar HPP-nya. Pakai kode atau link khusus supaya hasilnya bisa dilacak.',f:[['judul','Nama creator / akun'],['tanggal','Tanggal','date'],['platform','Platform',['Instagram','TikTok','YouTube','Lainnya']],['bayar','Bayaran uang (Rp)'],['pcs','Produk dikirim (pcs)'],['modal','HPP per produk (Rp)'],['hasil','Penjualan dari endorse (Rp)'],['status','Status',['Ditawari','Deal','Tayang','Selesai']],['detail','Kesepakatan & catatan','area']]},
+rencana:{t:'Planning',h:'Tulis target yang terukur dan punya tenggat. Fokus pada 3 hal terpenting minggu ini.',f:[['judul','Rencana / target'],['tenggat','Tenggat','date'],['status','Status',['Belum','Jalan','Selesai']],['detail','Langkah pertama & ukuran sukses','area']]},
+inovasi:{t:'Inovasi',h:'Nilai 1–5. Skor = dampak × keyakinan ÷ usaha. Uji manual dalam skala kecil (MVP) sebelum dibangun penuh.',f:[['judul','Nama ide'],['dampak','Dampak',['3','1','2','4','5']],['yakin','Keyakinan',['3','1','2','4','5']],['usaha','Usaha',['3','1','2','4','5']],['status','Tahap',['Ide','Uji','Jalan','Disimpan']],['detail','Masalah pelanggan & cara uji termurah','area']]},
+intel:{t:'Kompetitor',h:'Catat hanya yang bisa dicek sumbernya. Tandai dugaan sebagai dugaan.',f:[['judul','Nama kompetitor'],['harga','Harga / paket'],['jenis','Jenis info',['Fakta','Dugaan']],['tanggal','Tanggal cek','date'],['sumber','Sumber / link'],['kuat','Kekuatan mereka','area'],['lemah','Keluhan pelanggan / celah','area'],['aksi','Langkah kita','area']]},
+konten:{t:'Konten',h:'Rumus hook PAS: Masalah → Perbesar rasa masalahnya → Solusi. Satu konten, satu ajakan (CTA). Untuk lead magnet: beri sesuatu gratis, minta komentar kata kunci. Pakai bukti asli, jangan urgensi palsu.',f:[['judul','Hook / judul'],['tanggal','Tanggal tayang','date'],['platform','Platform',['Instagram','TikTok','LinkedIn','Facebook','X','Website','Product Hunt']],['status','Status',['Ide','Draf','Terjadwal','Tayang']],['detail','Naskah & CTA','area'],['hasil','Hasil (views, DM, penjualan)']]},
+usaha:{t:'Entrepreneur',h:'Jurnal keputusan & peluang: pisahkan fakta, perkiraan, dan opini. Akhiri dengan “apa yang saya lakukan?”',f:[['judul','Peluang / keputusan / pelajaran'],['tanggal','Tanggal','date'],['fakta','Fakta','area'],['kira','Perkiraan & risiko','area'],['aksi','Tindakan berikutnya','area']]}};
+const BRAND=[['nama','Nama brand'],['masalah','Masalah utama pelanggan'],['target','Target pelanggan'],['beda','Pembeda (USP)'],['janji','Janji brand / tagline'],['suara','Gaya bicara (3 kata sifat)'],['visi','Visi 1–3 tahun'],['produk','Produk & harga']];
+let items={},tab='beranda',ready=false,col=null,dl=null,jenis='keluar',month=today().slice(0,7),edit=null;
+const list=m=>Object.values(items).filter(x=>x.m===m).sort((a,b)=>String(b.tanggal||b.at).localeCompare(String(a.tanggal||a.at)));
+const profil=()=>items.profil||{};
+
+function local(){try{localStorage.setItem('markas',JSON.stringify(items))}catch(e){status('Tidak bisa menyimpan di perangkat ini. Unduh cadangan.')}}
+const status=t=>$('#status').textContent=t;
+async function put(id,o){if(!ready)return false;try{if(col)await col.doc(id).set(o);items[id]=o;if(!col)local();data();return true}catch(e){status('Gagal menyimpan, coba lagi.');return false}}
+async function del(id){try{if(col)await col.doc(id).delete();delete items[id];if(!col)local();data()}catch(e){status('Gagal menghapus.')}}
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+
+function field([k,l,t],v){const a=`name="${k}"`;return `<label>${l}${Array.isArray(t)?`<select ${a}>${t.map(o=>`<option ${o===v?'selected':''}>${o}</option>`).join('')}</select>`:t==='area'?`<textarea ${a} rows="3">${esc(v)}</textarea>`:`<input ${a} type="${t||'text'}" value="${esc(v??(t==='date'?today():''))}" ${k==='judul'?'required':''}>`}</label>`}
+// menerima 25000, 25.000, 25rb, 1,5jt
+function parse(s){s=String(s).toLowerCase().replace(/rp|\s/g,'');const m=s.match(/^([\d.,]+)(rb|k|jt)?$/);if(!m)return 0;const x=m[2]?+m[1].replace(',','.'):+m[1].replace(/\./g,'').replace(',','.');return Math.round(x*(m[2]==='jt'?1e6:m[2]?1e3:1))||0}
+
+function view(){
+$('#nav').innerHTML=[['beranda','Beranda'],['uang','Keuangan'],['produk','Produk & HPP'],['ilmu','Ilmu Bisnis'],['tanya','Tanya'],['brand','Brand'],...Object.entries(M).map(([k,v])=>[k,v.t]),['data','Cadangan']].map(([k,t])=>`<button data-tab="${k}" class="${k===tab?'on':''}">${{beranda:'🏡',uang:'💰',produk:'👜',ilmu:'📚',tanya:'💬',endorse:'🤝',brand:'🌿',rencana:'🗓️',inovasi:'💡',intel:'🔍',konten:'📸',usaha:'📓',data:'💾'}[k]} ${t}</button>`).join('');
+let h='';
+if(tab==='uang'){const c=edit&&items[edit]||{};h=`<form class="card" id="cash">
+<div class="row" style="justify-content:start"><button type="button" data-j="masuk">+ Uang masuk</button><button type="button" data-j="keluar">− Uang keluar</button></div>
+<p class="mut">Nama barang · harga satuan (boleh 65rb) · jumlah. Semua baris masuk buku kas sekaligus.</p><div id="items">${(edit?[{n:c.n??c.ket,h:c.h||c.jumlah,q:c.q||1}]:list('uang').length||jenis==='masuk'?[{q:1}]:[{n:'Totebag',h:'65rb',q:28},{n:'Plastik zipper',q:''},{n:'Ongkir',q:1}]).map(isi).join('')}</div>
+${edit?'':'<p><button type="button" data-item="">+ Baris</button> <span class="k"><button type="button" data-item="Totebag|65rb|28">+ Totebag</button> <button type="button" data-item="Plastik zipper||">+ Plastik zipper</button> <button type="button" data-item="Ongkir||1">+ Ongkir</button> <button type="button" data-item="Endorse||1">+ Endorse</button></span><span class="m"><button type="button" data-item="Totebag||1">+ Jual totebag</button></span></p>'}<p class="big" id="total"></p>
+<div class="grid"><label><span id="lkat">Kategori</span><select name="kat"></select></label><label class="m">Dari siapa<input name="dari" value="${esc(c.dari)}" placeholder="mis. Kak Sari, Toko A"></label><label class="m">Lewat mana<select name="via">${['-','Instagram / WA','Shopee','Tokopedia','TikTok Shop','Bazar / offline','Lainnya'].map(o=>`<option ${o===c.via?'selected':''}>${o}</option>`).join('')}</select></label>${field(['tanggal','Tanggal','date'],c.tanggal)}${field(['akun','Dompet',['Kas','Bank','E-wallet']],c.akun)}</div>
+<p><button class="pri" data-save>Simpan ke buku kas</button></p><p class="mut" id="pesan" role="status"></p></form>
+<div class="row"><h2>Ringkasan</h2><input type="month" id="month" value="${month}" aria-label="Bulan"></div><div id="out"></div>`}
+else if(tab==='brand')h=`<form class="card" id="profile"><h2>Fondasi brand</h2><div class="grid">${BRAND.map(f=>field(f,profil()[f[0]])).join('')}</div><p><button class="pri" data-save>Simpan profil</button></p></form><div class="card" id="out"></div>`;
+else if(tab==='produk'){const p=edit&&items[edit]||{judul:'Totebag',n:'',jual:'',biaya:['Kain','Sablon','Jahit','Label & kemasan'].map(n=>({n,q:1,h:'',t:'pcs'})).concat({n:'Ongkir bahan',q:1,h:'',t:'batch'})};h=`<form class="card" id="prod"><h2>Kalkulator produksi</h2><div class="card"><b>Cara isi (3 langkah)</b><p class="v">1. Jumlah produksi: mau buat berapa totebag, mis. 28.
+2. Di baris biaya, “jumlah dipakai” untuk <b>1 barang saja</b>, mis. totebag 1 × 65rb (bukan 28).
+3. Biaya yang dibayar sekali untuk semua, mis. ongkir, pilih “untuk semua produksi”.</p></div><div class="grid">${field(['judul','Nama produk'],p.judul)}<label>Jumlah produksi (pcs)<input name="n" inputmode="numeric" value="${esc(p.n)}" placeholder="mis. 50"></label><label>Harga jual per pcs<input name="jual" value="${esc(p.jual||'')}" placeholder="Rp"></label></div><p class="mut">Nama biaya · jumlah dipakai · harga satuan · untuk apa · hasil</p><div id="rows">${p.biaya.map(baris).join('')}</div><p><button type="button" data-add>+ Tambah biaya</button> <button class="pri" data-save>Simpan produk</button></p><div id="hasil"></div></form><div id="out"></div>`}
+else if(M[tab]){const m=M[tab],c=edit&&items[edit]||{};h=`<p class="mut">${m.h}</p><form class="card" id="entry"><div class="grid">${m.f.map(f=>field(f,c[f[0]])).join('')}</div><p><button class="pri" data-save>${edit?'Simpan perubahan':'Tambah'}</button></p></form><div id="out"></div>`}
+else if(tab==='ilmu')h=ilmu();
+else if(tab==='tanya')h=`<form class="card hero" id="ask"><h2>Tanya soal bisnismu</h2><p class="mut">Jawaban diambil dari catatan Alex Hormozi yang kamu kirim, lewat pencocokan kata kunci. Bukan AI, jadi pakai kalimat pendek.</p><label>Pertanyaan<input name="q" required placeholder="mis. cara rekrut karyawan"></label><p><button class="pri">Cari jawaban</button></p><p>${['Mau mulai usaha tapi takut','Konten sepi','Ada yang meniru produk','Cara rekrut','Saya kewalahan'].map(t=>`<button type="button" data-tanya="${t}">${t}</button>`).join(' ')}</p></form><div id="jawab" aria-live="polite"></div><div id="out"></div>`;
+else if(tab==='data')h=`<div class="card"><p>Unduh cadangan secara rutin.</p><button data-x="json">Unduh cadangan</button> <button data-x="csv">Unduh keuangan (CSV)</button><p><label>Pulihkan dari cadangan (data dengan ID sama akan ditimpa)<input type="file" id="file" accept=".json"></label></p></div>`;
+else h='<div id="out"></div>';
+$('#main').innerHTML=h;$('#main').insertAdjacentHTML('afterbegin',panel(tab));if($('#cash'))kind(edit?items[edit].jenis:jenis,items[edit]?.kat);if($('#prod'))hitung();if($('#cash'))jumlahkan();data()}
+function isi(r){return`<div class="it"><input aria-label="Nama barang" placeholder="Nama barang" value="${esc(r.n)}"><input aria-label="Harga satuan" placeholder="Harga satuan" value="${esc(r.h)}"><input aria-label="Jumlah" inputmode="decimal" placeholder="Jumlah" value="${esc(r.q)}"><b></b><button type="button" data-buang aria-label="Hapus baris">✕</button></div>`}
+const bacaItem=w=>({n:w.children[0].value.trim(),h:w.children[1].value,q:w.children[2].value});
+function jumlahkan(){let t=0;document.querySelectorAll('.it').forEach(w=>{const s=sub(bacaItem(w));t+=s;w.querySelector('b').textContent=rp(s)});$('#total').textContent='Total: '+rp(t)}
+document.addEventListener('input',e=>{if(e.target.closest('#cash'))jumlahkan()});
+function baris(r){return`<div class="rw"><input data-f="n" aria-label="Komponen" placeholder="Komponen" value="${esc(r.n)}"><input data-f="q" aria-label="Jumlah" inputmode="decimal" placeholder="Jumlah" value="${esc(r.q)}"><input data-f="h" aria-label="Harga satuan" placeholder="Harga satuan" value="${esc(r.h||'')}"><select data-f="t" aria-label="Jenis"><option value="pcs">untuk 1 barang</option><option value="batch" ${r.t==='batch'?'selected':''}>untuk semua produksi</option></select><b></b><button type="button" data-rm aria-label="Hapus baris">✕</button></div>`}
+const num=q=>{q=String(q).trim();if(/^[1-9]\d{0,2}(\.\d{3})+$/.test(q))q=q.replace(/\./g,'');return +q.replace(',','.')||0};
+const sub=r=>num(r.q)*parse(r.h);
+function readP(){const f=$('#prod');return{judul:f.judul.value,n:f.n.value,jual:f.jual.value,biaya:[...f.querySelectorAll('.rw')].map(w=>Object.fromEntries([...w.querySelectorAll('[data-f]')].map(i=>[i.dataset.f,i.value])))}}
+function calc(p){const s=t=>p.biaya.filter(r=>r.t===t).reduce((a,r)=>a+sub(r),0),per=s('pcs'),batch=s('batch'),n=Math.max(0,parseInt(p.n)||0),jual=parse(p.jual),hpp=per+(n?batch/n:0),total=per*n+batch;return{n,jual,per,batch,hpp,total,laba:jual-hpp,omzet:jual*n}}
+function hitung(){const p=readP(),c=calc(p);document.querySelectorAll('.rw').forEach((w,i)=>w.querySelector('b').textContent=rp(sub(p.biaya[i])));
+$('#hasil').innerHTML=!c.n?'<p class="mut">Isi jumlah produksi untuk melihat HPP dan laba.</p>':`<div class="grid">${stat('HPP per pcs',rp(c.hpp))}${stat('Total modal produksi',rp(c.total))}${c.jual?stat('Laba per pcs',rp(c.laba),'in')+stat('Laba jika habis terjual',rp(c.omzet-c.total),'in'):''}</div><p class="v">Saran harga jual: margin 30% = ${rp(c.hpp/.7)} · margin 50% = ${rp(c.hpp/.5)}${c.jual?`\nMargin kamu: ${Math.round(c.laba/c.jual*100)}%. ${c.jual>c.per?'Balik modal setelah terjual '+Math.ceil(c.total/c.jual)+' pcs.':'Harga jual belum menutup biaya per pcs.'}`:''}</p>${jelaskan(p,true)}`}
+document.addEventListener('input',e=>{if(e.target.closest('#prod'))hitung()});
+document.addEventListener('change',e=>{if(e.target.closest('#prod'))hitung()});
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if('item'in d){const[n,h,q]=d.item.split('|');$('#items').insertAdjacentHTML('beforeend',isi({n,h,q:q??1}));jumlahkan()}
+else if('buang'in d){b.parentNode.remove();jumlahkan()}
+else if('add'in d){$('#rows').insertAdjacentHTML('beforeend',baris({n:'',q:1,h:'',t:'pcs'}));hitung()}
+else if('rm'in d){b.parentNode.remove();hitung()}
+else if(d.go){if(d.go==='masuk'||d.go==='keluar'){jenis=d.go;tab='uang'}else tab=d.go;edit=null;view()}
+else if(d.catat){const p=items[d.id],c=calc(p),q=d.catat==='jual'?parseInt(b.closest('.card').querySelector('[data-qty]').value)||0:c.n,jumlah=Math.round(d.catat==='jual'?q*c.jual:c.total);
+if(jumlah<=0){status('Lengkapi harga dan jumlah dulu.');return}
+if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Yakin catat '+rp(jumlah)+'?';return}
+const id=uid();if(await put(id,{id,m:'uang',jenis:d.catat==='jual'?'masuk':'keluar',jumlah,kat:d.catat==='jual'?IN[0]:OUT[0],akun:'Kas',tanggal:today(),ket:p.judul+' × '+q+' pcs',at:new Date().toISOString()})){month=today().slice(0,7);status('Masuk ke buku kas ✓')}}});
+function kind(j,k){if(j!==jenis&&!edit){kind.d??={};kind.d[jenis]=[...document.querySelectorAll('.it')].map(bacaItem);$('#items').innerHTML=(kind.d[j]||[{q:1}]).map(isi).join('');jenis=j;jumlahkan()}jenis=j;
+document.querySelectorAll('.m').forEach(x=>x.style.display=j==='masuk'?'':'none');document.querySelectorAll('.k').forEach(x=>x.style.display=j==='masuk'?'none':'');$('#lkat').textContent=j==='masuk'?'Uang masuk dari mana':'Kategori pengeluaran';document.querySelectorAll('[data-j]').forEach(b=>b.className=b.dataset.j===j?'on':'');const op=a=>a.map(o=>`<option ${o===k?'selected':''}>${o}</option>`).join('');$('[name=kat]').innerHTML=j==='masuk'?`<optgroup label="Penjualan & pemasukan usaha">${op(IN.filter(o=>!MODAL.includes(o)))}</optgroup><optgroup label="Modal & investor (bukan penjualan)">${op(MODAL)}</optgroup>`:op(OUT)}
+
+const stat=(l,v,c='')=>`<div class="card"><div class="mut">${l}</div><div class="big ${String(v).startsWith('−')?'out':c}">${v}</div></div>`;
+const short=n=>(n<0?'−':'')+(Math.abs(n)>=1e6?+(Math.abs(n)/1e6).toFixed(1)+'jt':Math.abs(n)>=1e3?Math.round(Math.abs(n)/1e3)+'rb':Math.abs(n));
+function gfx(u){const[y,m]=month.split('-').map(Number);
+const d=[5,4,3,2,1,0].map(i=>{const t=new Date(Date.UTC(y,m-1-i,1)),k=t.toISOString().slice(0,7),s=(j,md)=>u.all.filter(x=>x.jenis===j&&(md===undefined||MODAL.includes(x.kat)===md)&&x.tanggal.startsWith(k)).reduce((n,x)=>n+x.jumlah,0);return{l:t.toLocaleString('id-ID',{month:'short',timeZone:'UTC'}),a:s('masuk',false),c:s('masuk',true),b:s('keluar'),s:u.all.filter(x=>x.tanggal.slice(0,7)<=k).reduce((n,x)=>n+(x.jenis==='masuk'?x.jumlah:-x.jumlah),0)}});
+const max=Math.max(1,...d.flatMap(x=>[x.a,x.b,x.c])),hi=Math.max(0,...d.map(x=>x.s)),lo=Math.min(0,...d.map(x=>x.s)),Y=v=>20+(hi-v)/(hi-lo||1)*140;
+const bar=(x,v,c)=>`<rect x="${x}" y="${170-v/max*150}" width="16" height="${v/max*150}" rx="6" fill="var(${c})"><title>${rp(v)}</title></rect>`;
+const kat={};u.mo.filter(x=>x.jenis==='keluar').forEach(x=>kat[x.kat]=(kat[x.kat]||0)+x.jumlah);
+const C=['#6f9a82','#d9929a','#e3b872','#8aa6c8','#a994c4','#c98f6b','#7fb8b5','#b5b06a'],K=Object.entries(kat).sort((a,b)=>b[1]-a[1]);let at=0;
+const cone=K.map(([,v],i)=>{const a=at;at+=v/u.keluar*100;return`${C[i%8]} ${a}% ${at}%`}).join();
+return`<div class="gfx"><div class="card"><b>Uang masuk vs keluar</b><div class="mut"><span class="dot" style="background:var(--pri)"></span>Penjualan <span class="dot" style="background:var(--acc)"></span>Keluar <span class="dot" style="background:var(--mut)"></span>Modal · 6 bulan</div><svg viewBox="0 0 360 195" role="img" aria-label="Grafik masuk dan keluar">${d.map((x,i)=>bar(i*60+5,x.a,'--pri')+bar(i*60+23,x.b,'--acc')+bar(i*60+41,x.c,'--mut')+`<text x="${i*60+30}" y="190" text-anchor="middle">${x.l}</text>`).join('')}</svg></div>
+<div class="card"><b>Tren saldo</b><div class="mut">Di bawah garis putus-putus berarti minus</div><svg viewBox="0 0 360 195" role="img" aria-label="Grafik saldo"><line x1="0" x2="360" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--mut)" stroke-dasharray="4"/><polyline fill="none" stroke="var(--pri)" stroke-width="3" points="${d.map((x,i)=>i*60+30+','+Y(x.s))}"/>${d.map((x,i)=>`<circle cx="${i*60+30}" cy="${Y(x.s)}" r="5" fill="var(${x.s<0?'--out':'--pri'})"/><text x="${i*60+30}" y="${Y(x.s)-10}" text-anchor="middle">${short(x.s)}</text><text x="${i*60+30}" y="190" text-anchor="middle">${x.l}</text>`).join('')}</svg></div>
+<div class="card"><b>Pengeluaran bulan ini</b>${K.length?`<div class="donut" style="background:conic-gradient(${cone})"></div>`+K.map(([k,v],i)=>`<div class="row mut"><span><span class="dot" style="background:${C[i%8]}"></span>${esc(k)}</span><span>${rp(v)} · ${Math.round(v/u.keluar*100)}%</span></div>`).join(''):'<p class="mut">Belum ada pengeluaran.</p>'}</div></div>`}
+function table(u){let s=0;const bulan=new Set(u.mo.map(x=>x.id));let awal=0;
+const rows=[...u.all].sort((a,b)=>(a.tanggal+a.at).localeCompare(b.tanggal+b.at)).map(x=>{const v=x.jenis==='masuk'?x.jumlah:-x.jumlah;s+=v;if(x.tanggal.slice(0,7)<month)awal+=v;return bulan.has(x.id)?`<tr><td>${esc(x.tanggal)}</td><td>${esc(x.kat)}</td><td>${esc(x.akun)}</td><td>${esc(x.ket)}</td><td class="n in">${v>0&&!MODAL.includes(x.kat)?rp(v):''}</td><td class="n">${v>0&&MODAL.includes(x.kat)?rp(v):''}</td><td class="n out">${v<0?rp(-v):''}</td><td class="n ${s<0?'out':''}">${rp(s)}</td><td>${actions(x.id)}</td></tr>`:''}).join('');
+return`<div class="card"><div class="row"><b>Buku kas</b><button data-x="csv">Unduh untuk Excel (CSV)</button></div><div class="xl"><table><thead><tr>${['Tanggal','Kategori','Dompet','Catatan','Penjualan/usaha','Modal','Keluar','Saldo','Aksi'].map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody><tr><td colspan="7">Saldo awal bulan</td><td class="n ${awal<0?'out':''}">${rp(awal)}</td><td></td></tr>${rows}</tbody><tfoot><tr><td colspan="4">Total bulan ini</td><td class="n">${rp(u.jual)}</td><td class="n">${rp(u.masuk-u.jual)}</td><td class="n">${rp(u.keluar)}</td><td class="n ${awal+u.masuk-u.keluar<0?'out':''}">${rp(awal+u.masuk-u.keluar)}</td><td></td></tr></tfoot></table></div></div>`}
+function rekap(u){const g={};u.mo.forEach(x=>{const k=x.jenis+'|'+(x.n||x.kat);g[k]??={j:x.jenis,n:x.n||x.kat,q:0,t:0};g[k].q+=x.q||1;g[k].t+=x.jumlah});
+const s={};u.mo.filter(x=>x.jenis==='masuk'&&!MODAL.includes(x.kat)).forEach(x=>{const k=x.kat+(x.via&&x.via!=='-'?' · '+x.via:'');s[k]=(s[k]||0)+x.jumlah});
+return`<div class="card"><b>🏦 Modal, investor & pinjaman (bulan ini)</b>${u.mo.filter(x=>x.jenis==='masuk'&&MODAL.includes(x.kat)).map(x=>`<div class="row mut"><span>${esc(x.tanggal)} · ${esc(x.kat)} · ${esc(x.dari||x.n||'')}</span><span>${rp(x.jumlah)}</span></div>`).join('')||'<p class="mut">Belum ada.</p>'}</div>
+<div class="card"><b>Penjualan & pemasukan usaha (bulan ini)</b>${Object.entries(s).sort((a,b)=>b[1]-a[1]).map(([k,t])=>`<div class="row mut"><span>${esc(k)}</span><span class="in">${rp(t)} · ${Math.round(t/u.jual*100)}%</span></div><div class="bar" style="width:${t/u.jual*100}%"></div>`).join('')||'<p class="mut">Belum ada uang masuk.</p>'}</div>
+<div class="card"><b>Rekap per barang bulan ini</b><div class="xl"><table><thead><tr><th>Barang</th><th>Jenis</th><th>Jumlah</th><th>Total</th></tr></thead><tbody>${Object.values(g).sort((a,b)=>b.t-a.t).map(r=>`<tr><td>${esc(r.n)}</td><td>${r.j==='masuk'?'Masuk':'Keluar'}</td><td class="n">${r.q}</td><td class="n ${r.j==='masuk'?'in':'out'}">${rp(r.t)}</td></tr>`).join('')}</tbody></table></div></div>`}
+const L={turun:['🌧️ Saat keuangan turun',['Tulis skenario terburuk dengan angka: berapa uang hilang dan apa langkah besok pagi. Takut yang dirinci jadi lebih kecil.','Jangan bilang “gagal” saja. Pecah jadi hambatan: perhatian (konten sepi), penjualan (tidak closing), atau produk (tidak repeat). Perbaiki satu per satu.','Jangan buru-buru ganti bisnis, karena itu mengulang waktu dari nol.','Uji 100 penawaran atau konten, lalu tiru 3 hal dari 10% hasil terbaik.','Berani bicara jujur lebih cepat soal masalah tim atau mitra.']],
+sedang:['⛅ Saat keuangan stabil',['Strategi adalah prioritas: pilih 1–2 pengungkit terbesar.','Fokus satu penawaran, satu saluran, satu tipe pelanggan.','Audit waktu per 15 menit selama 14 hari, lalu delegasikan tugas kecil.','Buat SOP dengan 3D: tulis, peragakan, lalu dampingi sampai bisa sendiri.','Cek tiap minggu: menarik perhatian, mengubahnya jadi pembeli, dan mengirim nilai.']],
+naik:['🌞 Saat keuangan naik',['Perkuat kualitas produk supaya pelanggan mau merekomendasikan.','Jaga fokus. Kesempatan yang berkilau bisa memecah perhatian.','Rekrut orang terbaik dan jangan biarkan standar buruk jadi kebiasaan.','Ditiru kompetitor? Jangan balas meniru, buat langkah berikutnya.','Jangan terlena cara lama. Coba saluran baru dalam skala kecil.']]};
+const U=[['Mental & keberanian','Berani terlihat belum jago. Keberanian berarti tetap bertindak walau takut.'],['Pasar yang baik (4P)','Ada masalah nyata (pain), mampu bayar, mudah dijangkau, dan pasarnya tumbuh.'],['Konten & pembeda','Menang lewat sudut pandang dan pesan yang jelas untuk kelompok spesifik. Konten edukasi diukur dari perubahan perilaku penonton.'],['Tim & budaya','Budaya adalah perilaku yang dibiarkan. Jadilah peduli, bukan sekadar manis: beri masukan Stop, Start, Keep secara pribadi.'],['Rekrutmen','Uji kandidat dengan kasus nyata. Orang yang paham bisa menjelaskan dengan sederhana.'],['Jangka panjang','Siap untuk perjalanan sekitar 10 tahun. Hipotesis awal wajar kalau salah. Cukup punya panutan, tidak wajib mentor.'],['Hidup','Kerja keras pada hal bermakna, jaga badan, berkarya, dan bersama orang yang sejalan. Periksa tuntutan “seharusnya”.']];
+const isiL=k=>`<div class="card"><b>${L[k][0]}</b>${L[k][1].map(t=>`<p class="v">• ${t}</p>`).join('')}</div>`;
+function status_(u){const[y,m]=month.split('-').map(Number),prev=new Date(Date.UTC(y,m-2,1)).toISOString().slice(0,7),a=u.all.filter(x=>x.tanggal.startsWith(prev)&&x.jenis==='masuk'&&!NONPL.includes(x.kat)).reduce((n,x)=>n+x.jumlah,0);return u.laba<0?'turun':!a?'':u.jual<a*.9?'turun':u.jual>a*1.1?'naik':'sedang'}
+function kondisi(u){const k=status_(u);return k?`<p class="mut">Kondisi ${month}: pendapatan dibanding bulan sebelumnya</p>${isiL(k)}`:'<div class="card mut">Saran sesuai kondisi muncul setelah ada data pendapatan dua bulan.</div>'}
+function ilmu(){return`<h2>Ilmu bisnis dari Alex Hormozi</h2><p class="mut">Diringkas dari catatanmu atas podcast The Diary Of A CEO. Pengelompokan turun, stabil, dan naik adalah susunan untuk dashboard ini, bukan dari Hormozi.</p>${kondisi(sums())}<h2>Semua kondisi</h2>${Object.keys(L).map(isiL).join('')}<h2>Semua pelajaran per bagian</h2>${Object.keys(P).map(panel).join('')}`}
+document.addEventListener('change',e=>{if(e.target.id==='persen')put('profil',{...profil(),id:'profil',m:'profil',persen:+e.target.value})});
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-bayar]');if(!b)return;const x=items[b.dataset.bayar];if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Yakin catat '+rp(parse(x.bayar))+'?';return}b.disabled=true;const id='end'+x.id;
+if(await put(id,{id,m:'uang',jenis:'keluar',jumlah:parse(x.bayar),kat:'Endorse / influencer',akun:'Bank',tanggal:today(),ket:'Endorse '+x.judul,at:new Date().toISOString()}))await put(x.id,{...x,dicatat:'ya'})});
+const P={
+beranda:['Beranda',['Tiga mesin bisnis: tarik perhatian, ubah jadi pembeli, kirim nilai.','Kenali fase: awal (buktikan 1 penawaran, 1 saluran, 1 tipe pelanggan), bertumbuh (sistem dan tim), besar (pemimpin dan alokasi modal). Jangan pakai taktik fase besar saat masih awal.','Daya ungkit: media, teknologi, sistem, dan delegasi membuat 1 jam kerja menghasilkan lebih banyak.'],[['Penjualan sepi','cek mesin mana yang macet, perbaiki satu dulu'],['Bingung mulai dari mana','tawarkan versi sederhana ke calon pembeli nyata minggu ini']]],
+uang:['Keuangan',['Rasa takut itu lebar tapi dangkal. Rinci angkanya: berapa uang dan waktu yang bisa hilang.','Pemula berpikir “untung atau gagal”. Ahli mengurai angka dan melihat dampaknya ke arus kas.','Hargai waktu: hemat sedikit tidak sepadan jika menghabiskan berjam-jam.'],[['Saldo menipis','tulis skenario terburuk dan langkah besok pagi'],['Biaya naik','urai per barang, cari satu hambatan terbesar']]],
+produk:['Produk & HPP',['Produk yang membuat pelanggan puas akan direkomendasikan tanpa diminta.','Tanya dari prinsip dasar: kenapa harus lewat perantara atau cara lama?','Buat penawaran minimum dulu, jangan menunggu sempurna.'],[['Produk baru','produksi sedikit, minta masukan, baru tambah'],['Pelanggan tidak beli lagi','perbaiki kualitas sebelum menambah iklan']]],
+endorse:['Endorse',['Perhatian harus bisa diubah jadi pembelian, bukan sekadar ramai.','Penjangkauan profesional yang gigih membuka kerja sama.','Pilih creator yang cocok dengan kelompok pembeli yang spesifik.'],[['Belum tahu creator yang cocok','coba skala kecil, catat hasilnya, ulangi yang terbaik'],['Ramai tapi tidak laku','cek tawaran, link, dan ajakannya']]],
+brand:['Brand',['4P pasar: ada masalah nyata, mampu bayar, mudah dijangkau, dan pasarnya tumbuh.','Menang lewat posisi, sudut pandang, dan kejelasan masalah, bukan adu kredensial.','Berani jadi diri sendiri, tidak sekadar ikut kerumunan.'],[['Pasar terasa ramai','persempit ke satu kelompok dengan satu masalah'],['Pesan susah dijelaskan','uji: apakah anak 8 tahun paham?']]],
+rencana:['Planning',['Makin besar target, makin sempit jalannya. Pilih target sesuai hidup yang kamu mau.','Strategi adalah prioritas. Pilih 1–2 hal berdampak terbesar, tolak sisanya.','Perjalanan sekitar 10 tahun: 5 mencari arah, 5 membangun. Ganti kendaraan berarti mengulang jam.','Audit waktu tiap 15 menit selama 14 hari, lalu delegasikan.','3D: dokumentasikan, peragakan, duplikasi.','Unicorn tidak ada: pecah peranmu ke beberapa orang. Pemimpin turun ke hambatan terbesar.'],[['Ide baru menggoda','simpan di Inovasi, selesaikan prioritas dulu'],['Kewalahan','audit waktu, delegasikan satu tugas rutin']]],
+inovasi:['Inovasi',['Hipotesis awal hampir pasti salah. Gagal bukan berarti dirimu gagal.','Bermainlah untuk berhasil, bukan untuk terbukti benar.','Meniru kemenangan lama seperti membeli lotre yang sudah diundi.','Sukses lama bisa membuatmu enggan mencoba saluran baru.','Pertanyaan polos dari pemula bisa melahirkan cara baru.'],[['Uji gagal','cari variabel penghambat, ubah satu, uji lagi'],['Cara lama masih laku','sisihkan porsi kecil untuk mencoba yang baru']]],
+intel:['Kompetitor',['Ditiru tanda kamu relevan. Peniru cenderung jadi nomor dua.','Jangan balas meniru. Ciptakan langkah berikutnya.','Jangan adu di medan keahlian mereka, cari sudut yang berbeda.'],[['Desainmu dijiplak','rilis pembaruan berikutnya'],['Mereka perang harga','tonjolkan pembeda dan pengalaman pelanggan']]],
+konten:['Konten',['Coba 100 kali, ambil 10% terbaik, cari 3 pembedanya, ulangi.','Seperti komedian menguji materi: simpan yang berhasil, buang sisanya.','Penghibur mengejar tontonan, pendidik mengubah perilaku.','Berani terlihat belum jago di depan orang yang kamu kenal.'],[['Views rendah','ganti hook dan sudut pandang, tambah volume'],['Views tinggi, penjualan rendah','perbaiki ajakan dan halaman beli']]],
+usaha:['Entrepreneur & tim',['Keberanian adalah bertindak walau takut. Menunda juga punya biaya, sering tidak terasa karena datang pelan.','Kalau masa depan terbaik di jalur sekarang terasa seperti hukuman, pikirkan ulang dengan rencana.','Rekan misionaris bertahan demi misi, tentara bayaran pergi saat krisis.','Segelintir orang hebat menghasilkan sebagian besar hasil. Standarmu naik seiring pengalaman.','Uji kandidat dengan kasus nyata, tanya siapa orang terhebat yang mereka kenal.','Salah pilih pemimpin merusak tim. Jangan tunda percakapan sulit.','Budaya mengalahkan strategi. Tegur secara pribadi, peduli lebih penting daripada sekadar manis.','Kritik fakta, bukan menghina orang. Pakai Stop, Start, Keep.','Sebelum bagi saham, sepakati kendali, laba, hasil penjualan usaha, dan tanggungan utang.','Tidak wajib punya mentor, pelajari cara panutan mengambil keputusan. Belajar berarti membeli waktu.','Kerja keras pada hal bermakna, olahraga, berkarya, bersama orang sejalan.','Periksa tuntutan “seharusnya”, pertanyakan keyakinanmu, dan pelajari yang memang ingin kamu pelajari.'],[['Anggota tim terlambat','tanya kendalanya secara pribadi'],['Mau rekrut','kerjakan dulu, tulis caranya, baru delegasikan']]]};
+function panel(k){const p=P[k];return p?`<details class="card hero"><summary><b>📚 Ilmu & skenario: ${p[0]}</b></summary>${p[1].map(t=>`<p class="v">• ${t}</p>`).join('')}<p><b>Skenario</b></p>${p[2].map(([a,b])=>`<p class="v">Kalau <b>${a}</b> → ${b}.</p>`).join('')}</details>`:''}
+// [judul, kata kunci, jawaban, bagian catatan]
+const QA=[
+['Memulai usaha','mulai usaha bisnis pemula awal','Fokus pada satu penawaran, satu saluran, dan satu tipe pelanggan. Tawarkan versi sederhana ke orang nyata minggu ini.','1 & 6'],
+['Takut gagal atau malu','takut gagal malu ragu berani diomongin','Tulis skenario terburuk: berapa uang dan waktu yang hilang, lalu langkah besok pagi. Berani berarti bertindak walau takut.','1 & 2'],
+['Berhenti kerja','resign berhenti kerja kantor keluar','Lihat apakah masa depan terbaik di pekerjaanmu memang yang kamu mau. Hitung risikonya dengan rinci. Awal usaha biasanya kerja lebih berat dan hasil lebih kecil.','2 & 15'],
+['Memilih pasar','pasar target pelanggan pembeli jualan apa niche','Cek 4P: ada masalah nyata, mampu membayar, mudah dijangkau, dan pasarnya tumbuh.','3'],
+['Persaingan ramai','saingan pesaing ramai jenuh beda pembeda brand','Menang lewat sudut pandang, kepribadian, dan kejelasan masalah untuk kelompok yang spesifik.','4'],
+['Ditiru kompetitor','tiru jiplak copy plagiat','Itu tanda kamu relevan. Jangan balas meniru, buat langkah berikutnya.','23'],
+['Konten sepi','konten views sepi viral posting hook','Buat banyak percobaan (sampai 100), ambil 10% terbaik, cari 3 pembedanya, ulangi.','17'],
+['Penjualan turun','penjualan jualan laku sepi turun omzet closing','Cek tiga mesin: menarik perhatian, mengubahnya jadi pembeli, dan mengirim nilai. Cari satu hambatan terbesar.','2 & 16'],
+['Ide gagal','ide gagal uji coba validasi','Hipotesis awal wajar kalau salah. Ubah satu variabel, uji lagi.','16'],
+['Pindah ide','pindah ganti bosan ide baru fokus','Setiap ganti kendaraan bisnis, jam 10 tahunmu mulai dari nol. Selesaikan prioritas dulu.','15'],
+['Target dan prioritas','target tujuan strategi prioritas rencana','Makin besar target, makin sempit jalannya. Strategi berarti memilih sedikit hal berdampak.','4 & 19'],
+['Rekrut orang','rekrut karyawan hiring wawancara admin','Kerjakan dulu perannya, lalu dokumentasikan, peragakan, duplikasi. Uji kandidat dengan kasus nyata.','8 & 12'],
+['Menegur tim','tegur telat tim sikap masukan konflik budaya','Bicara pribadi dan segera. Kritik faktanya, bukan orangnya: Stop, Start, Keep.','10 & 11'],
+['Memberhentikan orang','pecat berhentikan toxic','Beri umpan balik sejak awal. Jangan tunda percakapan sulit, apalagi bila pemimpinnya merusak tim.','9 & 11'],
+['Partner dan saham','partner mitra saham bagi modal ekuitas','Sepakati empat hal: kendali, pembagian kas, hasil penjualan usaha, dan tanggungan utang.','13'],
+['Kewalahan','capek lelah burnout kewalahan waktu sibuk delegasi','Catat aktivitas tiap 15 menit selama 14 hari, lalu delegasikan tugas bernilai rendah. Pecah peranmu ke beberapa orang.','18'],
+['Belajar dan mentor','mentor belajar skill kursus','Tidak wajib punya mentor. Pelajari cara panutan memutuskan, lalu praktikkan dalam jumlah banyak.','21 & 22'],
+['Semangat dan makna','semangat bahagia makna hidup motivasi seimbang','Jaga badan, hasilkan karya, dan bersama orang sejalan. Periksa tuntutan “seharusnya”.','24–26']];
+async function simpanTanya(q){const ok=await put('t'+uid(),{m:'tanya',judul:q,at:new Date().toISOString()});status(ok?'Pertanyaan disimpan':'Belum bisa menyimpan')}
+function jawab(q){const s=' '+q.toLowerCase().replace(/[^a-z0-9]+/g,' ')+' ';
+const hit=QA.map(x=>[x[1].split(' ').filter(k=>new RegExp(' (me[mn]?g?y?|ber|di|pe[mn]?g?|ter|se|ke)?'+k).test(s)).length,x]).filter(a=>a[0]).sort((a,b)=>b[0]-a[0]).slice(0,3);
+const luar=/pajak|hpp|harga|stok|supplier|merek|haki|izin|legal|iklan|ads|pembukuan|arus kas|cashflow|kontrak|komplain/.test(s);
+$('#jawab').innerHTML=(luar?'<div class="card warn">Catatanmu belum membahas topik ini dengan cukup. Jawaban di bawah, kalau ada, hanya yang berdekatan. Simpan pertanyaannya dan cari file tambahan.</div>':'')+(hit.map(([,x])=>`<div class="card"><b>${x[0]}</b><p class="v">${x[2]}</p><span class="mut">Sumber: catatanmu, bagian ${x[3]}</span></div>`).join('')||'<div class="card warn">Belum ketemu di catatanmu. Coba kata lain, atau simpan untuk dicarikan file.</div>')+`<p><button data-simpan="${esc(q)}">Belum terjawab, simpan</button></p>`}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tanya){$('[name=q]').value=b.dataset.tanya;jawab(b.dataset.tanya)}else if(b.dataset.simpan){b.disabled=true;simpanTanya(b.dataset.simpan)}});
+function jelaskan(p,buka){const c=calc(p);if(!c.n)return'';const isiR=p.biaya.filter(r=>sub(r)>0),salah=c.n>1&&isiR.some(r=>r.t==='pcs'&&num(r.q)===c.n);
+const baca=r=>`• ${esc(r.n||'Biaya')}: ${esc(r.q)} × ${rp(parse(r.h))} = ${rp(sub(r))}`;
+const A=isiR.filter(r=>r.t==='pcs'),B=isiR.filter(r=>r.t==='batch');
+return`${salah?'<p class="v out">⚠️ Ada “jumlah dipakai” yang sama dengan jumlah produksi. Kalau itu untuk semua barang, ganti jumlahnya jadi 1.</p>':''}<details ${buka?'open':''}><summary><b>Kenapa hasilnya segitu?</b></summary>
+<p class="v"><b>1. Biaya untuk 1 barang</b>\n${A.map(baca).join('\n')||'• belum ada'}\n= ${rp(c.per)}</p>
+<p class="v"><b>2. Biaya bersama, dibagi ${c.n} pcs</b>\n${B.map(baca).join('\n')||'• tidak ada'}\n${rp(c.batch)} ÷ ${c.n} = ${rp(c.batch/c.n)}</p>
+<p class="v"><b>3. HPP (modal 1 barang)</b>\n${rp(c.per)} + ${rp(c.batch/c.n)} = ${rp(c.hpp)}</p>
+<p class="v"><b>4. Total modal</b>\n(${rp(c.per)} × ${c.n}) + ${rp(c.batch)} = ${rp(c.total)}</p>
+${c.jual?`<p class="v"><b>5. Untung</b>\nPer barang: ${rp(c.jual)} − ${rp(c.hpp)} = ${rp(c.laba)}\nJika ${c.n} terjual: ${rp(c.omzet)} − ${rp(c.total)} = ${rp(c.omzet-c.total)}</p>`:'<p class="mut">Isi harga jual untuk melihat untung.</p>'}
+<p class="mut">Angka rupiah dibulatkan. Belum termasuk biaya yang tidak kamu tulis, seperti endorse atau potongan marketplace.</p></details>`}
+const minus=u=>u.saldo<0?`<div class="card warn"><b>Saldo minus ${rp(u.saldo)}</b><br>Cek pengeluaran terbesar, atau pastikan modal dan pemasukan sudah dicatat.</div>`:'';
+const actions=id=>`<span><button data-edit="${id}">Ubah</button> <button data-del="${id}">Hapus</button></span>`;
+function sums(){const all=list('uang'),mo=all.filter(x=>x.tanggal.startsWith(month)),s=(a,f)=>a.filter(f).reduce((n,x)=>n+x.jumlah,0),pl=x=>!NONPL.includes(x.kat);
+const jual=s(mo,x=>x.jenis==='masuk'&&pl(x)),hpp=s(mo,x=>x.kat===OUT[0]),ops=s(mo,x=>x.jenis==='keluar'&&pl(x))-hpp;
+return{all,mo,jual,hpp,ops,laba:jual-hpp-ops,masuk:s(mo,x=>x.jenis==='masuk'),keluar:s(mo,x=>x.jenis==='keluar'),saldo:s(all,x=>x.jenis==='masuk')-s(all,x=>x.jenis==='keluar'),iklan:s(mo,x=>x.kat===OUT[1])}}
+function data(){
+$('#brand').textContent=profil().nama||'Tawakal';
+document.querySelectorAll('[data-save]').forEach(b=>b.disabled=!ready);
+const o=$('#out');if(!o)return;const u=sums();
+if(tab==='uang'){const kat={};u.mo.filter(x=>x.jenis==='keluar').forEach(x=>kat[x.kat]=(kat[x.kat]||0)+x.jumlah);const max=Math.max(...Object.values(kat),1);
+o.innerHTML=`${minus(u)}<div class="grid">${stat('Saldo semua waktu',rp(u.saldo))}${stat('Penjualan & pemasukan usaha',rp(u.jual),'in')}${stat('Modal, investor & pinjaman',rp(u.masuk-u.jual))}${stat('Keluar bulan ini',rp(u.keluar),'out')}${stat('Laba usaha (perkiraan)',rp(u.laba),u.laba<0?'out':'in')}</div>
+<div class="card"><b>Laba rugi sederhana</b><p class="v">Pendapatan ${rp(u.jual)}
+− HPP / stok ${rp(u.hpp)}
+= Laba kotor ${rp(u.jual-u.hpp)}${u.jual?` (margin ${Math.round((u.jual-u.hpp)/u.jual*100)}%)`:''}
+− Biaya usaha ${rp(u.ops)}
+= Laba ${rp(u.laba)}</p><div class="mut">Basis kas. Modal, pinjaman, aset, dan prive tidak dihitung sebagai laba/biaya. Penyusutan dan pajak belum dihitung.</div></div>
+${rekap(u)}${gfx(u)}${table(u)}`}
+else if(tab==='brand'){const p=profil();o.innerHTML=`<b>Kalimat positioning</b><p class="v">Untuk ${esc(p.target||'[target]')} yang mengalami ${esc(p.masalah||'[masalah]')}, ${esc(p.nama||'[brand]')} hadir dengan ${esc(p.beda||'[pembeda]')}.</p>`}
+else if(tab==='produk'){o.innerHTML='<h2>Produk tersimpan</h2>'+(list('produk').map(p=>{const c=calc(p);return`<div class="card"><div class="row"><b>👜 ${esc(p.judul)}</b>${actions(p.id)}</div><p class="v">HPP ${rp(c.hpp)} · Jual ${rp(c.jual)} · <span class="${c.laba<0?'out':'in'}">Laba/pcs ${rp(c.laba)}</span> · ${c.n} pcs</p>${jelaskan(p)}<button data-catat="modal" data-id="${p.id}">Catat modal ke kas</button> <input data-qty inputmode="numeric" aria-label="Jumlah terjual" placeholder="Terjual (pcs)" size="10"> <button data-catat="jual" data-id="${p.id}">Catat penjualan</button></div>`}).join('')||'<p class="mut">Belum ada. Isi kalkulator lalu simpan.</p>')}
+else if(tab==='endorse'){const p=+(profil().persen??10),jatah=Math.round(u.jual*p/100),pakai=u.mo.filter(x=>x.kat==='Endorse / influencer').reduce((a,x)=>a+x.jumlah,0);
+o.innerHTML=`<div class="card"><label>Jatah endorse (% dari pendapatan bulan ini)<select id="persen">${[5,10,15,20].map(n=>`<option value="${n}" ${n===p?'selected':''}>${n}%</option>`).join('')}</select></label></div><div class="grid">${stat('Jatah bulan ini',rp(jatah))}${stat('Sudah dibayar',rp(pakai),'out')}${stat('Sisa jatah',rp(jatah-pakai),'in')}</div>`+list('endorse').map(x=>{const biaya=parse(x.bayar)+num(x.pcs)*parse(x.modal),h=parse(x.hasil),r=h-biaya;return`<div class="card"><div class="row"><b>🤝 ${esc(x.judul)}</b>${actions(x.id)}</div><p class="v">${esc(x.tanggal)} · ${esc(x.platform)} · ${esc(x.status)}\nBiaya total ${rp(biaya)} · Penjualan ${rp(h)}${h&&biaya?` · ${(h/biaya).toFixed(1)}× biaya · <span class="${r<0?'out':'in'}">selisih ${rp(r)}</span>`:''}\n${esc(x.detail)}</p>${x.dicatat?'<span class="mut">Bayaran sudah dicatat di kas ✓</span>':parse(x.bayar)?`<button data-bayar="${x.id}">Catat bayaran ke kas</button>`:''}</div>`}).join('')+'<p class="mut">Selisih di atas belum dikurangi HPP barang yang terjual, jadi bukan laba bersih.</p>'}
+else if(tab==='tanya'){o.innerHTML=`<div class="card"><b>Pertanyaan yang butuh file tambahan</b>${list('tanya').map(x=>`<div class="row"><p class="v">${esc(x.judul)}</p><button data-del="${x.id}">Hapus</button></div>`).join('')||'<p class="mut">Belum ada.</p>'}<p class="mut">Topik yang belum cukup di catatan: pembukuan & arus kas, penentuan harga, pajak, merek/HAKI, stok & supplier, iklan berbayar, kontrak endorse, layanan pelanggan.</p></div>`}
+else if(M[tab]){const skor=x=>Math.round(x.dampak*x.yakin/x.usaha*10)/10;let a=list(tab);if(tab==='inovasi')a.sort((x,y)=>skor(y)-skor(x));
+o.innerHTML=a.map(x=>`<div class="card"><div class="row"><b>${esc(x.judul)}${tab==='inovasi'?` · skor ${skor(x)}`:''}</b>${actions(x.id)}</div>${M[tab].f.slice(1).filter(f=>x[f[0]]).map(([k,l])=>`<p class="v"><span class="mut">${l}:</span> ${esc(x[k])}</p>`).join('')}</div>`).join('')||'<p class="mut">Belum ada catatan. Isi formulir di atas untuk menambah yang pertama.</p>'}
+else if(tab==='beranda'){const todo=list('rencana').filter(x=>x.status!=='Selesai').sort((a,b)=>String(a.tenggat).localeCompare(b.tenggat)).slice(0,3);
+const next=[!profil().masalah&&'Isi fondasi brand: target, masalah, dan pembeda.',!u.mo.length&&'Catat transaksi pertama bulan ini.',u.laba<0&&'Laba minus: periksa kategori pengeluaran terbesar.',u.iklan>0&&!list('konten').some(x=>x.hasil)&&'Ada biaya iklan: catat hasil konten agar tahu yang efektif.',!list('intel').length&&'Catat 3 kompetitor dan keluhan pelanggannya.',!list('inovasi').length&&'Tulis satu ide dan cara uji termurahnya.'].filter(Boolean).slice(0,3);
+o.innerHTML=`<div class="card hero"><h2>Halo, semangat berkarya hari ini ✨</h2><div class="quick"><button data-go="masuk">💰 Uang masuk</button><button data-go="keluar">🧾 Uang keluar</button><button data-go="produk">👜 Hitung produksi</button><button data-go="konten">📸 Rencana konten</button></div></div><div class="grid">${stat('Saldo',rp(u.saldo))}${stat('Laba bulan ini',rp(u.laba),u.laba<0?'out':'in')}${stat('Ide inovasi',list('inovasi').length)}${stat('Konten tayang',list('konten').filter(x=>x.status==='Tayang').length)}</div>
+${minus(u)}${gfx(u)}${kondisi(u)}<div class="card"><b>3 langkah berikutnya</b>${next.map(n=>`<p class="v">→ ${n}</p>`).join('')||'<p class="v">Dasar sudah lengkap. Kerjakan rencana terdekat.</p>'}</div>
+<div class="card"><b>Rencana terdekat</b>${todo.map(x=>`<p class="v">${esc(x.judul)} <span class="mut">${esc(x.tenggat)} · ${esc(x.status)}</span></p>`).join('')||'<p class="mut">Belum ada. Tambahkan di tab Planning.</p>'}</div>`}}
+
+async function save(name,text){if(!dl){status('Unduhan tidak tersedia di tampilan ini.');return}try{await dl.save({filename:name,data:text})}catch(e){status('Unduhan dibatalkan.')}}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.tab){tab=d.tab;edit=null;view()}
+else if(d.j)kind(d.j)
+else if(d.edit){edit=d.edit;view();scrollTo(0,0)}
+else if(d.del){if(b.textContent==='Yakin?'){if(edit===d.del){edit=null;view()}del(d.del)}else b.textContent='Yakin?'}
+else if(d.x==='json')save('cadangan-brand.json',JSON.stringify(items))
+else if(d.x==='csv'){const q=v=>{v=String(v??'');if(/^[=+\-@]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};save('keuangan.csv',[['tanggal','jenis','kategori','dompet','jumlah','catatan'],...list('uang').map(x=>[x.tanggal,x.jenis,x.kat,x.akun,x.jumlah,x.ket])].map(r=>r.map(q).join(',')).join('\n'))}});
+document.addEventListener('submit',async e=>{e.preventDefault();const f=e.target,v=Object.fromEntries(new FormData(f));
+if(f.id==='ask'){jawab(v.q);return}
+if(f.id==='prod'){const id=edit||uid();if(await put(id,{...readP(),id,m:'produk',at:items[id]?.at||new Date().toISOString()})){edit=null;view();status('Produk tersimpan ✓')}return}
+if(f.id==='profile'){if(await put('profil',{...profil(),...v,id:'profil',m:'profil'}))status('Profil tersimpan');return}
+if(f.id==='cash'){const els=[...f.querySelectorAll('.it')].filter(w=>parse(bacaItem(w).h)>0),kosong=f.querySelectorAll('.it').length-els.length;
+if(!els.length||!v.tanggal||els.some(w=>!(sub(bacaItem(w))>0))){$('#pesan').textContent='Isi harga, jumlah, dan tanggal dengan benar.';return}
+const btn=f.querySelector('[data-save]');btn.disabled=true;
+for(const w of els){const r=bacaItem(w),id=edit||uid(),q=num(r.q),h=parse(r.h);
+if(!await put(id,{id,m:'uang',jenis,kat:v.kat,akun:v.akun,tanggal:v.tanggal,n:r.n,q,h,dari:jenis==='masuk'?v.dari.trim():'',via:jenis==='masuk'?v.via:'',jumlah:Math.round(q*h),ket:(r.n||v.kat)+' ('+q+' × '+rp(h)+')'+(jenis==='masuk'?(v.dari.trim()?' · dari '+v.dari.trim():'')+(v.via!=='-'?' · via '+v.via:''):''),at:items[id]?.at||new Date().toISOString()})){$('#pesan').textContent='Sebagian gagal disimpan. Baris yang tersisa belum tercatat.';btn.disabled=false;return}
+w.remove();if(edit)break}
+month=v.tanggal.slice(0,7);edit=null;view();$('#pesan').textContent='Tersimpan ✓'+(kosong?' ('+kosong+' baris tanpa harga dilewati)':'');return}
+const cash=f.id==='cash';if(cash){v.jumlah=parse(v.jumlah);v.jenis=jenis;if(v.jumlah<=0||!v.tanggal){status('Isi jumlah dan tanggal dengan benar.');return}month=v.tanggal.slice(0,7)}
+const id=edit||uid();if(await put(id,{dicatat:items[id]?.dicatat||'',...v,id,m:cash?'uang':tab,at:items[id]?.at||new Date().toISOString()})){edit=null;view();status('Tersimpan ✓')}});
+document.addEventListener('input',e=>{if(e.target.name==='jumlah')$('#prev').textContent=rp(parse(e.target.value))});
+document.addEventListener('change',async e=>{if(e.target.id==='month'&&e.target.value){month=e.target.value;data()}
+if(e.target.id==='file'){try{const j=JSON.parse(await e.target.files[0].text());let n=0;for(const[id,o]of Object.entries(j))if(/^[a-z0-9]+$/.test(id)&&o&&(o.m==='profil'||o.m==='tanya'||M[o.m]||(o.m==='produk'&&Array.isArray(o.biaya))||(o.m==='uang'&&Number.isFinite(o.jumlah)&&typeof o.tanggal==='string'))){if(await put(id,{...o,id}))n++}status(n+' catatan dipulihkan')}catch(x){status('File cadangan tidak valid.')}}});
+
+function useLocal(){try{items=JSON.parse(localStorage.getItem('markas'))||{}}catch(e){}ready=true;status('Tersimpan di perangkat ini');view()}
+view();
+(async()=>{try{if(!window.claude?.use)return useLocal();
+claude.use('downloads').then(x=>dl=x);
+const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);const me=db&&user&&await user.id();if(!me)return useLocal();
+col=db.collection('data/users/'+me);let first=true;
+col.limit(1000).onSnapshot(s=>{items={};s.docs.forEach(d=>items[d.id]={...d.data()});ready=true;status('Tersimpan online (pribadi)');if(first){first=false;view()}else data()},()=>status('Koneksi data terputus. Muat ulang halaman.'))
+}catch(e){status('Data gagal dimuat. Muat ulang halaman.')}})();
+</script></body></html>
